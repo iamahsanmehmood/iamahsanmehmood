@@ -10,6 +10,7 @@
   <a href="https://medium.com/@iamahsanmehmood"><img src="https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white" alt="Medium"></a>
   <a href="https://openskp.com"><img src="https://img.shields.io/badge/openskp.com-1f6feb?style=flat-square&logo=googlechrome&logoColor=white" alt="openskp.com"></a>
   <a href="mailto:mail.ahsanmehmood@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://komarev.com/ghpvc/?username=iamahsanmehmood&style=flat-square&color=1f6feb&label=Profile+views&abbreviated=true" alt="Profile views">
 </p>
 
 ### 👋 About me
