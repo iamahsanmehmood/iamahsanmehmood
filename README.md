@@ -13,6 +13,11 @@
   <img src="https://komarev.com/ghpvc/?username=iamahsanmehmood&style=flat-square&color=1f6feb&label=Profile+views&abbreviated=true" alt="Profile views">
 </p>
 
+<p align="center">
+  <a href="https://openskp.com/ahsan/#film"><img src="assets/portfolio.gif" alt="Short clips of my projects: OpenSKP reading and converting a SketchUp file, the Blender add-on, SAIE building a villa, NVR Cast Hub and inpage-format" width="100%"></a>
+  <br><sub>🎬 <a href="https://openskp.com/ahsan/#film">Watch the full film</a> (0:56, music only)</sub>
+</p>
+
 ### 💼 Open to contract work
 
 I build **AI agents and MCP servers**, **web and desktop apps**, and tools that read, show and convert **3D and CAD files**. I also fix bugs and move old software to modern versions.
