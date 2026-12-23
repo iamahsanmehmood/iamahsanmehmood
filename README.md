@@ -13,13 +13,24 @@
   <img src="https://komarev.com/ghpvc/?username=iamahsanmehmood&style=flat-square&color=1f6feb&label=Profile+views&abbreviated=true" alt="Profile views">
 </p>
 
+### 💼 Open to contract work
+
+I build **AI agents and MCP servers**, **web and desktop apps**, and tools that read, show and convert **3D and CAD files**. I also fix bugs and move old software to modern versions.
+
+<p>
+  <a href="https://openskp.com/ahsan/"><img src="https://img.shields.io/badge/Hire_me-0969DA?style=for-the-badge" alt="Hire me"></a>
+  <a href="https://openskp.com/assets/me/Ahsan_Mehmood_CV.pdf"><img src="https://img.shields.io/badge/Download_CV-30363D?style=for-the-badge" alt="Download CV"></a>
+  <a href="https://www.upwork.com/freelancers/~013b870f45cd7e4345"><img src="https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"></a>
+  <a href="https://www.fiverr.com/me_ahsanmehmood"><img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"></a>
+</p>
+
 ### 👋 About me
 
-I'm a **full-stack software engineer in Islamabad, Pakistan**. I build web, desktop and AI software, with a speciality in **CAD, BIM and 3D file formats** for the construction industry.
+I'm a **full-stack software engineer in Islamabad, Pakistan**, with more than seven years of professional work in C#/.NET, Python and TypeScript. I made [OpenSKP](https://openskp.com), and I look after it.
 
-- 🏗️ **Technical Lead, Software Department** at Sysol Limited: engineering software for light-gauge steel detailers and estimators who work for builders in Australia and New Zealand
-- 🏭 **Software Developer (contract)** at Scottsdale Construction Systems: ScotFab, the production dashboard for Scottsdale Steel Frames
-- 🚀 **Co-founder** of [XechTech](https://xechtech.com): point-of-sale systems and apps for businesses in Pakistan
+- 🧑‍💻 **Technical Lead** at Sysol Limited since 2021: design, drawing and estimating programs for steel framing, and FrameSmart, a 3D collaboration website
+- 🖥️ **Software Developer (contract)** at Scottsdale Construction Systems: ScotFab, a production dashboard in React and Node.js
+- 🚀 **Co-Founder** of [XechTech](https://xechtech.com): point-of-sale, stock and web software for businesses in Pakistan
 
 ### 🧰 Tech I work with
 
@@ -38,11 +49,12 @@ Also: **SQL Server** · **Entity Framework** · **PySide6 / Qt** · **SketchUp, 
 <td width="50%" valign="top">
 
 **[OpenSKP](https://github.com/iamahsanmehmood/openskp)**<br>
-Read, write and convert SketchUp (.skp) files without the SketchUp SDK, in Python, TypeScript, C#, Dart and C++. Exports glTF, OBJ, STL, DXF, IFC4 and Fragments.
+Read, write and convert SketchUp (.skp) files without the SketchUp SDK, in Python, TypeScript, C#, Dart, C++ and Rust. Exports glTF, OBJ, STL, DXF, IFC4 and Fragments.
 
 <a href="https://github.com/iamahsanmehmood/openskp"><img src="https://img.shields.io/github/stars/iamahsanmehmood/openskp?style=flat-square&logo=github&label=stars" alt="stars"></a>
 <a href="https://pypi.org/project/openskp/"><img src="https://img.shields.io/pypi/dm/openskp?style=flat-square&logo=pypi&logoColor=white&label=PyPI" alt="PyPI downloads"></a>
 <a href="https://www.npmjs.com/package/openskp"><img src="https://img.shields.io/npm/dm/openskp?style=flat-square&logo=npm&label=npm" alt="npm downloads"></a>
+<br><sub>🎬 <a href="https://openskp.com/#film">Watch the film</a> (1:32) · <a href="https://openskp.com/viewer/">Try the web viewer</a></sub>
 <br><sub>📺 Featured by Blender 3D Architect: <a href="https://www.youtube.com/watch?v=q-Gjsa4tuPU">Blender and FreeCAD can now read and write SketchUp files</a> · <a href="https://www.youtube.com/watch?v=M43s__dC3FM">Blender 5.3 SketchUp import</a></sub>
 
 </td>
@@ -61,16 +73,17 @@ Cast your desktop, a browser tab or YouTube to any CCTV monitor. Your PC pretend
 <td width="50%" valign="top">
 
 **[SAIE](https://github.com/iamahsanmehmood/saie)**<br>
-An MCP server with 67+ tools that lets AI agents (Claude, Cursor, Ollama) build and inspect models in a live SketchUp session.
+An MCP server with 93 tools that lets AI agents such as Claude and Cursor read, build and check SketchUp models, with or without SketchUp.
 
 <a href="https://github.com/iamahsanmehmood/saie"><img src="https://img.shields.io/github/stars/iamahsanmehmood/saie?style=flat-square&logo=github&label=stars" alt="stars"></a>
 <img src="https://img.shields.io/badge/MCP-Python%20%C2%B7%20Ruby-8A2BE2?style=flat-square" alt="MCP, Python, Ruby">
+<br><sub>🎬 <a href="https://openskp.com/saie/">Watch an AI agent build a villa</a> (2:01)</sub>
 
 </td>
 <td width="50%" valign="top">
 
 **[urdu-tools](https://github.com/iamahsanmehmood/urdu-tools)**<br>
-Zero-dependency Urdu text processing for TypeScript, C# and Dart: normalisation, search, sorting, numbers to words and compound words. 850+ tests.
+Zero-dependency Urdu text processing for TypeScript, C# and Dart: normalisation, search, sorting, numbers to words and compound words. 747 tests.
 
 <a href="https://github.com/iamahsanmehmood/urdu-tools"><img src="https://img.shields.io/github/stars/iamahsanmehmood/urdu-tools?style=flat-square&logo=github&label=stars" alt="stars"></a>
 <a href="https://www.npmjs.com/package/urdu-tools"><img src="https://img.shields.io/npm/dm/urdu-tools?style=flat-square&logo=npm&label=npm" alt="npm downloads"></a>
@@ -79,7 +92,8 @@ Zero-dependency Urdu text processing for TypeScript, C# and Dart: normalisation,
 </tr>
 </table>
 
-Also: [Blender](https://github.com/iamahsanmehmood/blender-openskp) and [FreeCAD](https://github.com/iamahsanmehmood/freecad-openskp) add-ons for .skp import and export · [inpage-format](https://github.com/iamahsanmehmood/inpage-format), a reverse-engineered spec for InPage Urdu files
+**Add-ons for .skp files:** [Blender](https://github.com/iamahsanmehmood/blender-openskp) · [FreeCAD](https://github.com/iamahsanmehmood/freecad-openskp) · [Unreal Engine](https://github.com/iamahsanmehmood/unreal-openskp)<br>
+**Also:** [inpage-format](https://github.com/iamahsanmehmood/inpage-format), which reads the text out of old InPage files · [sample-files](https://github.com/iamahsanmehmood/sample-files), more than 380 small files for testing software
 
 ### ✍️ Latest writing
 
